@@ -3,10 +3,10 @@
   <h1>CSV to Markdown (.md)</h1>
   <p><strong>The fastest, 100% offline Chrome Extension to convert Excel cells & CSV data into GitHub-flavored Markdown tables.</strong></p>
   
-  <a href="CHROME_WEB_STORE_LINK">
+  <a href="https://chromewebstore.google.com/detail/ajccleaeioedipekpeckfikcefcapkcm?utm_source=github&utm_medium=readme&utm_campaign=repo">
     <img src="https://img.shields.io/badge/Chrome_Web_Store-Available-blue?logo=google-chrome&style=for-the-badge" alt="Available on Chrome Web Store">
   </a>
-  <a href="https://directolog.gumroad.com/l/csv-md">
+  <a href="https://directolog.gumroad.com/l/csv-md?utm_source=github&utm_medium=readme&utm_campaign=repo">
     <img src="https://img.shields.io/badge/Gumroad-PRO_Version-ff90e8?logo=gumroad&style=for-the-badge" alt="Get PRO on Gumroad">
   </a>
   <br><br>
@@ -30,7 +30,7 @@ While there are many online converters, **pasting sensitive work data (like fina
 
 ## 📥 Installation
 
-1. Go to the [Chrome Web Store page](#) *(Link coming soon)*.
+1. Go to the [Chrome Web Store page](https://chromewebstore.google.com/detail/ajccleaeioedipekpeckfikcefcapkcm?utm_source=github&utm_medium=readme&utm_campaign=repo).
 2. Click **"Add to Chrome"**.
 3. Pin the extension to your toolbar for quick access.
 
@@ -59,7 +59,7 @@ We offer two lifetime licenses:
 - **Personal License ($19)**: For individual use.
 - **Commercial License ($39)**: For use in companies and commercial projects.
 
-👉 [**Get a Lifetime PRO License on Gumroad**](https://directolog.gumroad.com/l/csv-md)
+👉 [**Get a Lifetime PRO License on Gumroad**](https://directolog.gumroad.com/l/csv-md?utm_source=github&utm_medium=readme&utm_campaign=repo)
 
 ## 🛠️ Built With
 - **Vanilla JavaScript** - For maximum performance and lightweight footprint.
